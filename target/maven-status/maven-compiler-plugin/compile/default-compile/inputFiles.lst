@@ -1,0 +1,14 @@
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/BookManagementApplication.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/controller/LibraryController.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/dto/BookDto.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/entity/Book.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/repository/BookRepository.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/BaseBookDecorator.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/BestsellerBookDecorator.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/BookCatalog.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/BookDecorator.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/BookService.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/BookServiceProxy.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/FeaturedBookDecorator.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/service/LibraryFacade.java
+/Users/horiastanescu/Desktop/SA/task2/design_patterns/structural_design_patterns/src/main/java/org/example/structural/utils/BookMapper.java
